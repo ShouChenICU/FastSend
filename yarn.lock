@@ -2259,13 +2259,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@intlify/core@npm:^11.1.12, @intlify/core@npm:^11.4.8":
-  version: 11.4.14
-  resolution: "@intlify/core@npm:11.4.14"
+"@intlify/core-base@npm:11.4.28":
+  version: 11.4.28
+  resolution: "@intlify/core-base@npm:11.4.28"
   dependencies:
-    "@intlify/core-base": "npm:11.4.14"
-    "@intlify/shared": "npm:11.4.14"
-  checksum: 10c0/b9a65e290013b166b92d0f03aa75c7e240b7eac06afa8186bee695c9e32400499e3b140727cb538126e3d606464efa1e5f180476e286d0c83aa792901548798f
+    "@intlify/devtools-types": "npm:11.4.28"
+    "@intlify/message-compiler": "npm:11.4.28"
+    "@intlify/shared": "npm:11.4.28"
+  checksum: 10c0/d0a35f023899e7add06820c4a004e0db71d944044dd263a06f62f9cb9107b9fbdc970cf8c136e7f620a9c7d03d8e6c5ad433ac3a9ffe13b608a10169ff89a4cd
+  languageName: node
+  linkType: hard
+
+"@intlify/core@npm:^11.1.12, @intlify/core@npm:^11.4.8":
+  version: 11.4.28
+  resolution: "@intlify/core@npm:11.4.28"
+  dependencies:
+    "@intlify/core-base": "npm:11.4.28"
+    "@intlify/shared": "npm:11.4.28"
+  checksum: 10c0/9185e4bbe761a4507f178c18f449e2f6017cd3aee027878b9a3b7fc2bf3485dd23d8257d02d3e2163b40f73f1fdefd43af90ec46c885ca79f92890d6669783d3
   languageName: node
   linkType: hard
 
@@ -2276,6 +2287,16 @@ __metadata:
     "@intlify/core-base": "npm:11.4.14"
     "@intlify/shared": "npm:11.4.14"
   checksum: 10c0/42015e849fe69ad9f845853780783dd19f89edd992ab5269fa0d2e222ef53687db544813fde311cc9b932763c6ec10135bd52e3a1faf56cb39e1c95b61814f77
+  languageName: node
+  linkType: hard
+
+"@intlify/devtools-types@npm:11.4.28":
+  version: 11.4.28
+  resolution: "@intlify/devtools-types@npm:11.4.28"
+  dependencies:
+    "@intlify/core-base": "npm:11.4.28"
+    "@intlify/shared": "npm:11.4.28"
+  checksum: 10c0/70a2be8085e830c16c25275eec4c6ffed7a926e8777d86a2060f491b44ca08d6c04e6500d4ba9d1cd39dfa934d007173766d0a6b9b038f845c4d14269720a565
   languageName: node
   linkType: hard
 
@@ -2296,6 +2317,16 @@ __metadata:
     "@intlify/shared": "npm:11.4.14"
     source-map-js: "npm:^1.0.2"
   checksum: 10c0/389636cb1a11da3641a9f80ab272ec1c63a2637a2bbe6b74df5cdf36dc18d8d51932bb26233c0b32d67defaf63fbb1645199c12f2c11621e4f3d62f5e9a3d92b
+  languageName: node
+  linkType: hard
+
+"@intlify/message-compiler@npm:11.4.28":
+  version: 11.4.28
+  resolution: "@intlify/message-compiler@npm:11.4.28"
+  dependencies:
+    "@intlify/shared": "npm:11.4.28"
+    source-map-js: "npm:^1.2.2"
+  checksum: 10c0/758bc2504a5bfc2aa94c1a842f48b825d0f50c13b825cdc80becb46ea9ca2db5fb2a3b15ce7a82d0abf60f983bb13aa5474c04724571c985ac22c2415c0d66e3
   languageName: node
   linkType: hard
 
