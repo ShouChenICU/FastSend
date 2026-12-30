@@ -51,6 +51,7 @@
     "koa": "^3.3.1",
     "launch-editor": "^2.14.2",
     "minimatch": "^11.0.25",
+    "node-forge": "^1.5.0",
     "postcss-selector-parser": "^7.1.6",
     "rollup": "^4.60.0",
     "serialize-javascript": "^7.1.3",

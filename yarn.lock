@@ -8111,10 +8111,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-forge@npm:^1.4.0":
-  version: 1.4.6
-  resolution: "node-forge@npm:1.4.6"
-  checksum: 10c0/812bc44390beef2341a4a95d4a608ccdd5c13e0ad6f463ab2e8385245f028dde7dad1766a19afb125af9dca7624eb5f7c5becdd1b71a0e0262226fc81a3f4f21
+"node-forge@npm:^1.5.0":
+  version: 1.6.0
+  resolution: "node-forge@npm:1.6.0"
+  checksum: 10c0/6e8cea5f682c340e8723e6e3bb2b94c20e430f6f40d5f2de729621e9549c394710ed45de78f1ba1e070317f40e3d74f47da64dad93ee8890d850ae1874d348fe
   languageName: node
   linkType: hard
 
